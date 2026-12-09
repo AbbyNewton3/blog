@@ -11,6 +11,10 @@ title: "Resume"
 **York University** · 2024 – 2026
 
 - Courses: Principles of Remote Sensing, Cloud Physics, Space Situational Awareness (used STK in this course)
+Thesis: Advancing Tools to Analyze the Atmosphere of Ancient and Modern Mars
+If you want to see some pretty cloud videos, look here: Newton, Abigail, 2026, "Field Test Videos from Testing a Photodiode Radiometer Capable of Martian Cloud Detection", https://doi.org/10.5683/SP4/LI7LWD, Borealis, V1
+
+
 
 ### Bachelor of Applied Science: Chemical Engineering — First Class
 **Queen's University** · 2019 – 2024
