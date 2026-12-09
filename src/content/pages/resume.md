@@ -11,9 +11,7 @@ title: "Resume"
 **York University** · 2024 – 2026
 
 - Courses: Principles of Remote Sensing, Cloud Physics, Space Situational Awareness (used STK in this course)
-Thesis: Advancing Tools to Analyze the Atmosphere of Ancient and Modern Mars
-If you want to see some pretty cloud videos, look here: Newton, Abigail, 2026, "Field Test Videos from Testing a Photodiode Radiometer Capable of Martian Cloud Detection", https://doi.org/10.5683/SP4/LI7LWD, Borealis, V1
-
+- Thesis: Advancing Tools to Analyze the Atmosphere of Ancient and Modern Mars
 
 
 ### Bachelor of Applied Science: Chemical Engineering — First Class
@@ -55,6 +53,12 @@ If you want to see some pretty cloud videos, look here: Newton, Abigail, 2026, "
 - Owned this project from the design phase to integration and testing: designed and prototyped a 9-channel multispectral photodiode radiometer, taking into consideration heat transfer through materials, spanning UV through NIR (290–975 nm) for autonomous cloud detection using Fusion360 (3D and 2D CAD software), PrusaSlicer 3D printers, and Arduino micro integration.
 - Integrated optical bandpass filters, custom noise filter electronics, and a bias voltage circuit.
 - Developed and executed test campaign, validating instrument performance, successfully distinguishing cloud cover from wildfire smoke aerosols using radiometric spectral analysis in Python.
+
+If you want to see some pretty cloud videos, look here: Newton, Abigail, 2026, "Field Test Videos from Testing a Photodiode Radiometer Capable of Martian Cloud Detection", https://doi.org/10.5683/SP4/LI7LWD, Borealis, V1
+
+<video controls playsinline preload="metadata" width="100%">
+  <source src="/death_valley_short.mp4" type="video/mp4" />
+</video>
 
 ## University Projects & Research
 
